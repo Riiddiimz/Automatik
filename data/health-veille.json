@@ -2,8 +2,8 @@
   "source": "veille",
   "label": "Veille cyber officielle",
   "status": "ok",
-  "checkedAt": "2026-12-06T20:29:07.487656+00:00",
-  "lastSuccessAt": "2026-12-06T20:29:07.487656+00:00",
+  "checkedAt": "2026-12-07T08:05:22.936284+00:00",
+  "lastSuccessAt": "2026-12-07T08:05:22.936284+00:00",
   "message": "La collecte s'est terminée sans erreur.",
-  "runUrl": "https://github.com/Riiddiimz/Automatik/actions/runs/47697887896"
+  "runUrl": "https://github.com/Riiddiimz/Automatik/actions/runs/47777158136"
 }
