@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-14T14:00:12.798389+00:00",
+  "generatedAt": "2026-12-15T13:54:34.058804+00:00",
   "fortinet": [
+    {
+      "source": "FortiGuard PSIRT",
+      "label": "PSIRT",
+      "title": "SSHole password authentication bypass (CVE-2026-123158)",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+      "date": "2026-12-14T07:00:00+00:00",
+      "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a p"
+    },
     {
       "source": "FortiGuard PSIRT",
       "label": "PSIRT",
@@ -47,7 +55,7 @@
       "title": "Authentication bypass in administrative interface",
       "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
       "date": "2026-12-09T07:00:00+00:00",
-      "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.19"
+      "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise: IP:166.88.100.22613.193.1"
     },
     {
       "source": "FortiGuard PSIRT",
@@ -144,14 +152,6 @@
       "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
       "date": "2026-11-18T07:00:00+00:00",
       "summary": "CVSSv3 Score: 8.1 CVE-2026-114938Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle G"
-    },
-    {
-      "source": "FortiGuard PSIRT",
-      "label": "PSIRT",
-      "title": "Double free in signal handler",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
-      "date": "2026-10-13T07:00:00+00:00",
-      "summary": "CVSSv3 Score: 2.1 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Revised on 2026-12-04 00:00:00"
     },
     {
       "source": "FortiGuard PSIRT",
@@ -420,22 +420,6 @@
       "summary": "Avis de sécurité CISA publié au format structuré CSAF."
     },
     {
-      "source": "CISA ICS Advisories",
-      "label": "CISA ICS Advisories",
-      "title": "CISA Malcolm",
-      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-342-02.json",
-      "date": "2026-12-08T06:00:00+00:00",
-      "summary": "Avis de sécurité CISA publié au format structuré CSAF."
-    },
-    {
-      "source": "CISA ICS Advisories",
-      "label": "CISA ICS Advisories",
-      "title": "CEFALY Connected",
-      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-342-01.json",
-      "date": "2026-12-08T06:00:00+00:00",
-      "summary": "Avis de sécurité CISA publié au format structuré CSAF."
-    },
-    {
       "source": "Fortinet CISO Collective",
       "label": "Fortinet CISO Collective",
       "title": "NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know",
@@ -580,20 +564,36 @@
       "summary": "Avis de sécurité CISA publié au format structuré CSAF."
     },
     {
+      "source": "CISA ICS Advisories",
+      "label": "CISA ICS Advisories",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-316-04.json",
+      "date": "2026-10-30T00:00:00+00:00",
+      "summary": "Avis de sécurité CISA publié au format structuré CSAF."
+    },
+    {
+      "source": "CISA ICS Advisories",
+      "label": "CISA ICS Advisories",
+      "title": "Siemens Industrial Edge Management",
+      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-316-03.json",
+      "date": "2026-10-30T00:00:00+00:00",
+      "summary": "Avis de sécurité CISA publié au format structuré CSAF."
+    },
+    {
+      "source": "CISA ICS Advisories",
+      "label": "CISA ICS Advisories",
+      "title": "Siemens Desigo, Gridscale",
+      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-316-02.json",
+      "date": "2026-10-30T00:00:00+00:00",
+      "summary": "Avis de sécurité CISA publié au format structuré CSAF."
+    },
+    {
       "source": "FortiGuard Outbreak Alerts",
       "label": "FortiGuard Outbreak Alerts",
       "title": "Node2Shell Remote Code Execution",
       "url": "https://fortiguard.fortinet.com/outbreak-alert/node2shell",
       "date": "2026-10-27T07:00:00+00:00",
       "summary": "CVE-2026-111497 is an out-of-bounds write vulnerability in Google's Brotli decoder, a component used to decompress data encoded with the Brotli compression algorithm. Brotli is widely used in web communications and is incorporated into software libraries, runtimes, and HTTP clients, including Node.js."
-    },
-    {
-      "source": "CISA ICS Advisories",
-      "label": "CISA ICS Advisories",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-316-05.json",
-      "date": "2026-10-23T00:00:00+00:00",
-      "summary": "Avis de sécurité CISA publié au format structuré CSAF."
     },
     {
       "source": "Fortinet CISO Collective",
@@ -2514,7 +2514,7 @@
     "title": "Fortinet Releases Security Hardening Release for Multiple Products",
     "source": "https://www.fortinet.com/blog/ciso-collective/fortinet-releases-security-hardening-release-for-multiple-products",
     "publishedAt": "2026-10-21T13:00:00+00:00",
-    "checkedAt": "2026-12-14T14:00:12.798389+00:00",
+    "checkedAt": "2026-12-15T13:54:34.058804+00:00",
     "disclosureDate": "2026-11-10",
     "severityNote": "Fortinet qualifie globalement ces mises à jour de correctifs critiques et élevés; la sévérité par CVE n'est pas détaillée dans cette annonce.",
     "note": "Cette matrice indique les plages affectées et les versions correctives annoncées. Les identifiants CVE et les détails techniques par vulnérabilité ne figurent pas dans cette page; consulter les avis PSIRT détaillés avant toute décision de remédiation.",
