@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:13:28.032136+00:00",
+  "generatedAt": "2026-12-27T22:14:36.874487+00:00",
   "fortinet": [
     {
       "source": "FortiGuard PSIRT",
@@ -163,6 +163,14 @@
     }
   ],
   "cyber": [
+    {
+      "source": "FortiGuard Outbreak Alerts",
+      "label": "FortiGuard Outbreak Alerts",
+      "title": "ARTEX- Autonomous AI Attack Framework",
+      "url": "https://fortiguard.fortinet.com/outbreak-alert/artex",
+      "date": "2026-12-27T07:00:00+00:00",
+      "summary": "ARTEX does not introduce new attack techniques and is not itself malware, an exploit, or a threat actor. Its significance is operational: it chains existing tools and tradecraft with continuous AI planning, parallel execution and on-the-fly code generation, compressing intrusions that once took days into hours."
+    },
     {
       "source": "CISA Cybersecurity Advisories",
       "label": "CISA Cybersecurity Advisories",
@@ -818,14 +826,6 @@
       "url": "https://fortiguard.fortinet.com/outbreak-alert/smartertools-smartermail-rce",
       "date": "2026-04-06T07:00:00+00:00",
       "summary": "An actively targeted vulnerability has been identified in SmarterTools SmarterMail, tracked as CVE-2025-52691, with a CVSS score of 10.0 (Critical). The flaw allows unauthenticated attackers to upload arbitrary files to any location on the mail server, potentially resulting in remote code execution (RCE)."
-    },
-    {
-      "source": "FortiGuard Outbreak Alerts",
-      "label": "FortiGuard Outbreak Alerts",
-      "title": "Iran-linked Cyber Attacks",
-      "url": "https://fortiguard.fortinet.com/outbreak-alert/iran-linked-cyber-attacks",
-      "date": "2026-03-31T07:00:00+00:00",
-      "summary": "This report provides an overview of ongoing Iran-linked cyber operations, highlighting activity attributed to state-aligned proxies and hacktivist groups. The vulnerabilities listed are suspected to be exploited by actors associated with Iran in real-world campaigns, consistent with observed tactics, techniques, and procedures (TTPs). Iran-linked operations "
     },
     {
       "source": "Fortinet CISO Collective",
@@ -2505,7 +2505,7 @@
     "title": "Fortinet Releases Security Hardening Release for Multiple Products",
     "source": "https://www.fortinet.com/blog/ciso-collective/fortinet-releases-security-hardening-release-for-multiple-products",
     "publishedAt": "2026-10-21T13:00:00+00:00",
-    "checkedAt": "2026-12-27T13:13:28.032136+00:00",
+    "checkedAt": "2026-12-27T22:14:36.874487+00:00",
     "disclosureDate": "2026-11-10",
     "severityNote": "Fortinet qualifie globalement ces mises à jour de correctifs critiques et élevés; la sévérité par CVE n'est pas détaillée dans cette annonce.",
     "note": "Cette matrice indique les plages affectées et les versions correctives annoncées. Les identifiants CVE et les détails techniques par vulnérabilité ne figurent pas dans cette page; consulter les avis PSIRT détaillés avant toute décision de remédiation.",
