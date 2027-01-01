@@ -1,9 +1,9 @@
 {
   "source": "veille",
   "label": "Veille cyber officielle",
-  "status": "ok",
-  "checkedAt": "2026-12-31T19:48:57.540569+00:00",
+  "status": "error",
+  "checkedAt": "2027-01-01T06:51:06.981032+00:00",
   "lastSuccessAt": "2026-12-31T19:48:57.540569+00:00",
-  "message": "La collecte s'est terminée sans erreur.",
-  "runUrl": "https://github.com/Riiddiimz/Automatik/actions/runs/53028149018"
+  "message": "Le workflow GitHub Actions a échoué. Les dernières données publiées sont conservées, mais peuvent être anciennes.",
+  "runUrl": "https://github.com/Riiddiimz/Automatik/actions/runs/53103049256"
 }
