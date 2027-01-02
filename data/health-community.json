@@ -2,8 +2,8 @@
   "source": "community",
   "label": "Fortinet Community",
   "status": "error",
-  "checkedAt": "2027-01-02T06:05:04.794701+00:00",
+  "checkedAt": "2027-01-02T13:38:48.579525+00:00",
   "lastSuccessAt": null,
   "message": "Le workflow GitHub Actions a échoué. Les dernières données publiées sont conservées, mais peuvent être anciennes.",
-  "runUrl": "https://github.com/Riiddiimz/Automatik/actions/runs/53257827036"
+  "runUrl": "https://github.com/Riiddiimz/Automatik/actions/runs/53305032661"
 }
